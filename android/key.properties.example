@@ -1,0 +1,14 @@
+# Copy this file to android/key.properties and fill in your own values.
+# android/key.properties is ignored by git (android/.gitignore). Never commit it.
+#
+# Create the keystore once, in a folder outside the project:
+#   keytool -genkey -v -keystore C:/Users/Youssef/keys/qatra-upload.jks ^
+#     -storetype JKS -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+# (Windows: keep it on one line, or use ^ at the end of each line as above.)
+#
+# Then: flutter build appbundle --release
+storePassword=PUT_YOUR_STORE_PASSWORD_HERE
+keyPassword=PUT_YOUR_KEY_PASSWORD_HERE
+keyAlias=upload
+# Absolute path, forward slashes work on Windows:
+storeFile=C:/Users/Youssef/keys/qatra-upload.jks
